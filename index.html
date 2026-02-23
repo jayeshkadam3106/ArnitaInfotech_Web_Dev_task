@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JK Multi-Speciality Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>JK MULTI-SPECIALITY HOSPITAL</h1>
+
+    <h2>Book Appointment</h2>
+
+    <form id="appointmentForm">
+
+        <input type="text" id="name" placeholder="Patient Name" required><br>
+
+        <input type="email" id="email" placeholder="Email Address" required><br>
+
+        <select id="department" required>
+            <option value="">Select Department</option>
+            <option>Cardiology</option>
+            <option>Orthopedic</option>
+            <option>Neurology</option>
+            <option>General Medicine</option>
+        </select><br>
+
+        <input type="date" id="date" required><br>
+
+        <select id="time" required>
+            <option value="">Select Time Slot</option>
+            <option>10:00 AM</option>
+            <option>11:00 AM</option>
+            <option>12:00 PM</option>
+            <option>02:00 PM</option>
+            <option>03:00 PM</option>
+        </select><br><br>
+
+        <button type="submit">Book Appointment</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <hr>
+
+    <h2>Check Appointment Status</h2>
+
+    <input type="text" id="trackID" placeholder="Enter Appointment ID"><br><br>
+
+    <button onclick="checkStatus()">Check Status</button>
+
+    <p id="statusMessage"></p>
+
+    <hr>
+
+    <a href="admin.html">Admin Login</a>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
